@@ -1,4 +1,4 @@
-<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>۲۰۴۸ هخامنشی</title>
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><script src="https://developer.eitaa.com/eitaa-web-app.js"></script><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>۲۰۴۸ هخامنشی</title>
 <meta name="claude:search" content="بازی عددی ۲۰۴۸ با تم هخامنشی و تخت جمشید. A Persian-language 2048 puzzle with Achaemenid stone tiles, swipe controls and local records.">
 <style>
 :root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -86,14 +86,12 @@ const ea=()=>window.Eitaa&&window.Eitaa.WebApp;
 const tryEa=f=>{try{const w=ea();if(w)f(w)}catch{}};
 const go0=go;go=id=>{go0(id);tryEa(w=>id=='game'?w.BackButton.show():w.BackButton.hide())};
 const beep0=beep;beep=f=>{beep0(f);tryEa(w=>w.HapticFeedback.impactOccurred(f>400?'medium':'light'))};
-const sdk=document.createElement('script');sdk.src='https://developer.eitaa.com/eitaa-web-app.js';
-sdk.onload=()=>{tryEa(w=>w.ready());tryEa(w=>w.expand());tryEa(w=>w.BackButton.onClick(()=>go('menu')));tryEa(w=>{if($('game').classList.contains('on'))w.BackButton.show()})};
-document.head.append(sdk);
+tryEa(w=>w.ready());tryEa(w=>w.expand());tryEa(w=>w.BackButton.onClick(()=>go('menu')));
 </script><div id="adly-container"></div>
 <style>#adly-container{position:fixed;left:0;right:0;bottom:env(safe-area-inset-bottom,0px);z-index:5;display:flex;justify-content:center;max-height:22vh;overflow:auto}body[data-s=game] #adly-container{display:none}</style>
 <script>
 const ad=document.createElement('script');ad.src='https://myadino.ir/widget/adly-widget.js';
 ad.onload=()=>{try{AdlyWidget.init({apiKey:'81d0897674475e7d43c317d82f59113c',containerId:'adly-container',barnamk:'erdarbazi_app',appRef:207})}catch(e){console.warn(e)}};
-document.head.append(ad);
+addEventListener('load',()=>setTimeout(()=>document.head.append(ad),500));
 </script>
 </body></html>
